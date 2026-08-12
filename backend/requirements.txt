@@ -11,7 +11,7 @@ opencv-python-headless==4.10.0.84
 Pillow==10.3.0
 numpy==1.26.4
 
-pytorch-grad-cam==1.4.6
+grad-cam==1.4.8
 lime==0.2.0.1
 scikit-image==0.23.2
 
