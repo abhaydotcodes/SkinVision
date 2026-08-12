@@ -1,0 +1,9 @@
+node_modules/ 
+dist/ 
+__pycache__/ 
+*.pth 
+.env 
+.vscode/ 
+.DS_Store 
+*.pth 
+models/best_model.pth 

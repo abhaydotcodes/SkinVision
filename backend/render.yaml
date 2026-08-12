@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: skinvision-backend
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: standard  # see README_DEPLOYMENT.md — free tier will NOT work for this model
+    healthCheckPath: /health
+    envVars:
+      - key: MODEL_CHECKPOINT_PATH
+        value: /app/models/best_model.pth
