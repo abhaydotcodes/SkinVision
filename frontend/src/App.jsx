@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Analytics } from "@vercel/analytics/react";
 import ImageUpload from "./components/ImageUpload";
 import ResultsCard from "./components/ResultsCard";
 import NotIdentifiedCard from "./components/NotIdentifiedCard";
@@ -25,6 +26,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen">
+      <Analytics />
       <header className="border-b border-line">
         <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
           <div className="flex items-center gap-3">
